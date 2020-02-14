@@ -4,7 +4,7 @@ It is also only optional for each file, meaning you can leave out files and the 
 
 # Any Game Modules
 ## Command
-`"command`" Executes a server command or a player command
+`"command"` Executes a server command or a player command
 
 - `"command"` The command line to run there are some strings that can be replaced such as:
    - `{clientid}` Replaces with the client's id number
