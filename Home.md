@@ -36,4 +36,6 @@ But offers alot more room for designing categories and items in different ways.
 
 - `"slot"` If the item has a slot, if a client equips a different item that has the same slot, the previous item with that slot is unequipped. **This should only be used with the same plugin and item type as it is not called when the item is unequipped.**
 
+- `"stack"` If the client can have more than one of the time in his/her inventory.
+
 - `"trade"` If the item can be traded with other users (currently trading does not exist and this key has no effects).
