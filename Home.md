@@ -71,3 +71,22 @@ public ItemResult BatStore_Item(int client, bool equipped, KeyValues item, int i
 The default subplugin is based on a module system with each type of item in different files (eg. batstore/trails.sp)    
 It is also only optional for each file, meaning you can leave out files and the subplugin will still compile.      
 `"type"` setting determines which item is going to be used.
+
+### Command
+`"command`" Executes a server command or a player command
+
+- `"command"` The command line to run there are some strings that can be replaced such as:
+   - `{clientid}` Replaces with the client's id number
+   - `{userid}` Replaces with the client's userid number
+   - `{steamid}` Replaces with the client's steamid (AuthId_Steam2)
+   - `{name}` Replaces with the client's username
+
+- `"fail"` If defined, if any part of the command output matches this string (if defined) it'll consider as a fail and the item won't be used up
+
+- `"success"` If defined, if any part of the command output doesn't match this string (if defined) it'll consider as a fail and the item won't be used up
+
+- `"client"` If to use a client command instead of the server running the command (`"fail"` and `"success"` aren't available with this)
+   0 - [ServerCommand](https://www.sourcemod.net/new-api/console/ServerCommand "ServerCommand • console • SourceMod Scripting API Reference") / [ServerCommandEx](https://www.sourcemod.net/new-api/console/ServerCommandEx "ServerCommandEx • console • SourceMod Scripting API Reference")
+   1 - [ClientCommand](https://www.sourcemod.net/new-api/console/ClientCommand "ClientCommand • console • SourceMod Scripting API Reference")
+   2 - [FakeClientCommand](https://www.sourcemod.net/new-api/console/FakeClientCommand "FakeClientCommand • console • SourceMod Scripting API Reference")
+   3 - [FakeClientCommandEx](https://www.sourcemod.net/new-api/console/FakeClientCommandEx "FakeClientCommandEx • console • SourceMod Scripting API Reference")
