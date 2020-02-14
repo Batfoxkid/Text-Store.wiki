@@ -2,7 +2,7 @@ The default subplugin is based on a module system with each type of item in diff
 It is also only optional for each file, meaning you can leave out files and the subplugin will still compile.      
 `"type"` setting determines which item is going to be used.
 
-# Any Game Modules
+# Standard Modules
 ## Command
 `"command"` Executes a server command or a player command
 
