@@ -1,6 +1,6 @@
 This store uses a subplugin based system for item uses.
 
-### The Forward
+## The Forward
 ```sourcepawn
 public ItemResult BatStore_Item(int client, bool equipped, KeyValues item, int index, const char[] name, int &count)
 ```
@@ -16,7 +16,7 @@ public ItemResult BatStore_Item(int client, bool equipped, KeyValues item, int i
 
 - `return` An ItemResult enum which determines the end result of the item.
 
-### ItemResult Enum
+## ItemResult Enum
 - `Item_None` Does nothing to the item
 
 - `Item_Used` Removes one instance of the item in the client's inventory
