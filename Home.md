@@ -2,7 +2,7 @@
 But offers alot more room for designing categories and items in different ways.                                
 **Do not have two of the same name for any Category or Item. It will cause side effects with saving/loading.**
 
-### Formatting
+## Formatting
 ```
 "Item Name"
 {
@@ -21,7 +21,7 @@ But offers alot more room for designing categories and items in different ways.
 }
 ```
 
-### Item Settings
+## Item Settings
 - `"cost"` Is the main price of an item, this is required to be a value more than zero, otherwise the item will be treated as a category instead.
 
 - `"desc"` The description of the item shown while viewing the item.
