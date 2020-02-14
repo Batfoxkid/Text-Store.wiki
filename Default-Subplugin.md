@@ -32,12 +32,6 @@ Note this precaches automatically but doesn't add to the downloads table.
 
 - `"width"` The width of the trail
 
-## tVip
-`"tvip"` An item that communicates with the [tVip plugin](https://github.com/Totenfluch/tVip "Totenfluch/tVip: Plugin for Sourcemod that allows to manage VIPs more easily with a database and ingame menu").                  
-This item does require the plugin installed in order to use it.
-
-- `"duration"` Duration of VIP in minutes
-
 ## Voting
 `"voting"` Starts a vote with a yes/no, if successful, it runs a server command.
 
@@ -49,7 +43,7 @@ This item does require the plugin installed in order to use it.
 
 - `"maptime"` How much to extend the map if the vote was successful
 
-# TF2-Only Modules
+# Third-Party Modules
 ## Freak Fortress 2
 `"freak_fortress_2"` Specific natives for [Freak Fortress 2](https://github.com/50DKP/FF2-Official "50DKP/FF2-Official: Freak Fortress 2 is a one versus all mod for Team Fortress 2. It is the successor to the Vs. Saxton Hale plugin.")                    
 This item does require the plugin installed in order to use it.
@@ -59,3 +53,9 @@ This item does require the plugin installed in order to use it.
 - `"unlock"` Unlocks the given boss from being blocked off (goes by boss's filename)
 
 - `"select"` Selects the given boss as the current selection (goes by boss's filename) (Only available on [Unofficial Freak Fortress](https://github.com/Batfoxkid/FreakFortressBat "Batfoxkid/FreakFortressBat: An unofficial edit of Freak Fortress 2 made for anyone to improve their server and bosses."))
+
+## tVip
+`"tvip"` An item that communicates with the [tVip plugin](https://github.com/Totenfluch/tVip "Totenfluch/tVip: Plugin for Sourcemod that allows to manage VIPs more easily with a database and ingame menu").                  
+This item does require the plugin installed in order to use it.
+
+- `"duration"` Duration of VIP in minutes
