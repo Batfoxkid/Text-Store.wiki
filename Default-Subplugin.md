@@ -2,8 +2,8 @@ The default subplugin is based on a module system with each type of item in diff
 It is also only optional for each file, meaning you can leave out files and the subplugin will still compile.      
 `"type"` setting determines which item is going to be used.
 
-## Any Game Modules
-### Command
+# Any Game Modules
+## Command
 `"command`" Executes a server command or a player command
 
 - `"command"` The command line to run there are some strings that can be replaced such as:
@@ -22,7 +22,7 @@ It is also only optional for each file, meaning you can leave out files and the 
    - `2` [FakeClientCommand](https://www.sourcemod.net/new-api/console/FakeClientCommand "FakeClientCommand • console • SourceMod Scripting API Reference")
    - `3` [FakeClientCommandEx](https://www.sourcemod.net/new-api/console/FakeClientCommandEx "FakeClientCommandEx • console • SourceMod Scripting API Reference")
 
-### Trails
+## Trails
 `"trail"` Attachs a trail to a client (automatically hides if cloaked in TF2).                   
 Note this precaches automatically but doesn't add to the downloads table.
 
@@ -32,13 +32,13 @@ Note this precaches automatically but doesn't add to the downloads table.
 
 - `"width"` The width of the trail
 
-### tVip
+## tVip
 `"tvip"` An item that communicates with the [tVip plugin](https://github.com/Totenfluch/tVip "Totenfluch/tVip: Plugin for Sourcemod that allows to manage VIPs more easily with a database and ingame menu").                  
 This item does require the plugin installed in order to use it.
 
 - `"duration"` Duration of VIP in minutes
 
-### Voting
+## Voting
 `"voting"` Starts a vote with a yes/no, if successful, it runs a server command.
 
 - `"title"` The title of the vote
@@ -49,8 +49,8 @@ This item does require the plugin installed in order to use it.
 
 - `"maptime"` How much to extend the map if the vote was successful
 
-## TF2-Only Modules
-### Freak Fortress 2
+# TF2-Only Modules
+## Freak Fortress 2
 `"freak_fortress_2"` Specific natives for [Freak Fortress 2](https://github.com/50DKP/FF2-Official "50DKP/FF2-Official: Freak Fortress 2 is a one versus all mod for Team Fortress 2. It is the successor to the Vs. Saxton Hale plugin.")                    
 This item does require the plugin installed in order to use it.
 
