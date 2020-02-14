@@ -7,6 +7,6 @@
 - [Default Subplugin](https://github.com/Gamers-Freak-Fortress/Bat-Store/wiki/Default-Subplugin)
    - [Command](https://github.com/Gamers-Freak-Fortress/Bat-Store/wiki/Default-Subplugin#command)
    - [Trails](https://github.com/Gamers-Freak-Fortress/Bat-Store/wiki/Default-Subplugin#trails)
-   - [tVip](https://github.com/Gamers-Freak-Fortress/Bat-Store/wiki/Default-Subplugin#tvip)
    - [Voting](https://github.com/Gamers-Freak-Fortress/Bat-Store/wiki/Default-Subplugin#voting)
    - [Freak Fortress 2](https://github.com/Gamers-Freak-Fortress/Bat-Store/wiki/Default-Subplugin#freak-fortress-2)
+   - [tVip](https://github.com/Gamers-Freak-Fortress/Bat-Store/wiki/Default-Subplugin#tvip)
