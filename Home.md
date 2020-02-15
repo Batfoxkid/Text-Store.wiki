@@ -1,4 +1,4 @@
-`configs/batstore/store.cfg` is another KeyValues based system.                                                    
+`configs/textstore/store.cfg` is another KeyValues based system.                                                    
 But offers alot more room for designing categories and items in different ways.                                
 **Do not have two of the same name for any Category or Item. It will cause side effects with saving/loading.**
 
