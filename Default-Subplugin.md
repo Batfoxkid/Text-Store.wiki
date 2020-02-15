@@ -1,4 +1,4 @@
-The default subplugin is based on a module system with each type of item in different files (eg. batstore/trails.sp)    
+The default subplugin is based on a module system with each type of item in different files (eg. `textstore/trails.sp`)    
 It is also only optional for each file, meaning you can leave out files and the subplugin will still compile.      
 `"type"` setting determines which item is going to be used.
 
