@@ -2,7 +2,7 @@ This store uses a subplugin based system for item uses.
 
 ## The Forward
 ```sourcepawn
-public ItemResult BatStore_Item(int client, bool equipped, KeyValues item, int index, const char[] name, int &count)
+public ItemResult TextStore_Item(int client, bool equipped, KeyValues item, int index, const char[] name, int &count)
 ```
 - `client` Client index will always be valid as this is called when the client selects the menu item
 
