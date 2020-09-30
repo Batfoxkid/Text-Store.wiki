@@ -3,7 +3,7 @@ It is also only optional for each file, meaning you can leave out files and the 
 `"type"` setting determines which item is going to be used.
 
 # Standard Modules
-## Command
+## Loot Boxes
 `"boxes"` Allows creating crates, lootboxes, etc.          
 
 - `"locked"` If defined, requires this item to unlock and use. (Will consume the item in the process.)
