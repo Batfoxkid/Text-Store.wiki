@@ -1,8 +1,10 @@
+# Store
+
 `configs/textstore/store.cfg` is another KeyValues based system.                                                    
 But offers alot more room for designing categories and items in different ways.                                
 **Do not have two of the same name for any Category or Item. It will cause side effects with saving/loading.**
 
-## Formatting
+## Store Format
 ```
 "Item Name"
 {
@@ -38,4 +40,48 @@ But offers alot more room for designing categories and items in different ways.
 
 - `"stack"` If the client can have more than one of the time in his/her inventory.
 
-- `"trade"` If the item can be traded with other users (currently trading does not exist and this key has no effects).
+- `"trade"` If the item can be traded with other users (currently trading does not exist and this key has no effect).
+
+# Crafting
+
+`configs/textstore/crafting.cfg`           
+Crafting allows players to use items to create new ones, this is optionally and the crafting config can be removed to safely disable this feature.      
+Similar towards the store config but having the same names for categories or recipes is allowed.
+
+## Crafting Format
+```
+"Recipe Name"
+{
+	"Item Name A"
+	{
+		// Recipe Item Settings
+	}
+	"Item Name B"
+	{
+		// Recipe Item Settings
+	}
+}
+"Category Name"
+{
+	"Recipe Name"
+	{
+		// Recipe Settings
+	}
+	"Recipe Name"
+	{
+		// Recipe Settings
+	}
+}
+```
+
+## Recipe Settings
+- `"cost"` How much credits gained/lost through this recipe, this is required to be defined, otherwise the recipe will be treated as a category instead.
+
+- `"admin"` The admin flag requirement to use this recipe (eg. "abc", "z", etc.)
+
+## Recipe Item Settings
+- `"cost"` How much of this item it costs to use this recipe.
+
+- `"consume"` If the item is used up when using this recipe depending on "cost" value.
+
+- `"gain"` How much of this item is gained through this recipe.
